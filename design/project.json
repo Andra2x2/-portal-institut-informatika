@@ -1,0 +1,116 @@
+{
+  "projectId": "14731666515973842473",
+  "resourceName": "projects/14731666515973842473",
+  "title": "Institut Informatika",
+  "projectType": "DESIGN_V2",
+  "visibility": "PRIVATE",
+  "designSystem": "Institut Informatika Cendekia - Design System",
+  "thumbnail": "thumbnail.png",
+  "screens": [
+    {
+      "id": "node_14817864743701316597",
+      "title": "Portal Beranda (Desktop 1366px)",
+      "deviceType": "DESKTOP",
+      "width": 1366,
+      "height": 5320,
+      "file": "screens/01-portal-beranda-desktop.html",
+      "bytes": 7409701
+    },
+    {
+      "id": "node_12680116473430146906",
+      "title": "Portal Beranda (Mobile 360px)",
+      "deviceType": "MOBILE",
+      "width": 390,
+      "height": 6437,
+      "file": "screens/02-portal-beranda-mobile.html",
+      "bytes": 7393475
+    },
+    {
+      "id": "node_14741599316495894065",
+      "title": "Detail Proyek Mahasiswa (Desktop 1366px)",
+      "deviceType": "DESKTOP",
+      "width": 1366,
+      "height": 1588,
+      "file": "screens/03-detail-proyek-desktop.html",
+      "bytes": 987172
+    },
+    {
+      "id": "node_12300537539216789501",
+      "title": "Admin Login (Desktop & Mobile)",
+      "deviceType": "DESKTOP",
+      "width": 1280,
+      "height": 1024,
+      "file": "screens/04-admin-login.html",
+      "bytes": 13288
+    },
+    {
+      "id": "node_7890241051931431575",
+      "title": "Dashboard Admin (Desktop & Mobile)",
+      "deviceType": "DESKTOP",
+      "width": 1280,
+      "height": 1024,
+      "file": "screens/05-admin-dashboard.html",
+      "bytes": 26027
+    },
+    {
+      "id": "node_11795310900386975026",
+      "title": "Pengelolaan Proyek Mahasiswa (Desktop & Mobile)",
+      "deviceType": "DESKTOP",
+      "width": 1280,
+      "height": 1024,
+      "file": "screens/06-admin-kelola-proyek.html",
+      "bytes": 28548
+    },
+    {
+      "id": "node_10835385011732376128",
+      "title": "Pengelolaan Tag (Desktop & Mobile)",
+      "deviceType": "DESKTOP",
+      "width": 1280,
+      "height": 1024,
+      "file": "screens/07-admin-kelola-tag.html",
+      "bytes": 24228
+    }
+  ],
+  "components": [
+    {
+      "id": "button",
+      "name": "Button",
+      "category": "Actions",
+      "file": "components/button.html",
+      "variants": 3,
+      "bytes": 6113
+    },
+    {
+      "id": "card",
+      "name": "Card",
+      "category": "Containment",
+      "file": "components/card.html",
+      "variants": 3,
+      "bytes": 4172
+    },
+    {
+      "id": "chip",
+      "name": "Chip",
+      "category": "Feedback",
+      "file": "components/chip.html",
+      "variants": 3,
+      "bytes": 3591
+    },
+    {
+      "id": "input-field",
+      "name": "Input Field",
+      "category": "Forms",
+      "file": "components/input-field.html",
+      "variants": 2,
+      "bytes": 3017
+    },
+    {
+      "id": "table",
+      "name": "Table",
+      "category": "Navigation",
+      "file": "components/table.html",
+      "variants": 1,
+      "bytes": 2600
+    }
+  ]
+}

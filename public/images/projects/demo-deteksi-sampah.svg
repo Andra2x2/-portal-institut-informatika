@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Ilustrasi sistem deteksi sampah dengan kamera sensor">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EFF4FB"/>
+      <stop offset="1" stop-color="#DCE8F5"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <!-- kerucut pemindaian kamera -->
+  <path d="M170 120 L540 250 L540 360 Z" fill="#164C86" opacity="0.12"/>
+  <path d="M170 120 L540 250 M170 120 L540 360" stroke="#164C86" stroke-opacity="0.45" stroke-width="3" stroke-dasharray="10 10"/>
+  <!-- kamera sensor -->
+  <g>
+    <rect x="105" y="92" width="130" height="58" rx="14" fill="#073B78"/>
+    <circle cx="140" cy="121" r="17" fill="#FFFFFF"/>
+    <circle cx="140" cy="121" r="8" fill="#164C86"/>
+    <rect x="168" y="108" width="52" height="10" rx="5" fill="#FFFFFF" opacity="0.8"/>
+    <rect x="168" y="126" width="38" height="10" rx="5" fill="#FFFFFF" opacity="0.55"/>
+    <path d="M235 121 h45" stroke="#073B78" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="292" cy="121" r="8" fill="#C58B68"/>
+  </g>
+  <!-- tempat sampah -->
+  <g>
+    <path d="M518 232 h148 l-16 140 a14 14 0 0 1 -14 12 h-88 a14 14 0 0 1 -14 -12 Z" fill="#073B78"/>
+    <rect x="505" y="208" width="174" height="28" rx="12" fill="#164C86"/>
+    <rect x="565" y="188" width="54" height="22" rx="10" fill="#164C86"/>
+    <path d="M560 268 v78 M592 268 v78 M624 268 v78" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="9" stroke-linecap="round"/>
+    <!-- label daur ulang sederhana -->
+    <circle cx="430" cy="300" r="34" fill="#FFFFFF" stroke="#164C86" stroke-width="4"/>
+    <path d="M430 278 a22 22 0 1 1 -15 34" fill="none" stroke="#164C86" stroke-width="6" stroke-linecap="round"/>
+    <path d="M408 300 l8 18 l16 -10" fill="none" stroke="#164C86" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- sampah terdeteksi -->
+  <rect x="618" y="300" width="26" height="26" rx="5" fill="#C58B68"/>
+  <circle cx="655" cy="338" r="14" fill="#FFFFFF" stroke="#164C86" stroke-width="4"/>
+  <rect y="384" width="800" height="66" fill="#DCE8F5"/>
+</svg>

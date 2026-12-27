@@ -1,0 +1,45 @@
+<!-- Component Group: Input Field (Forms) -->
+
+<!-- Variant: Text & Password -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg max-w-2xl">
+      <!-- COMPONENT: input-field-text -->
+      <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Judul Proyek Mahasiswa</span>
+        <input
+          type="text"
+          placeholder="Contoh: Sistem Deteksi Dini Banjir"
+          aria-describedby="input-field-text-1-hint"
+          class="w-full rounded bg-surface-container-lowest border border-outline-variant px-gutter-md py-gutter-sm text-body-md text-on-surface placeholder:text-on-surface-variant/70 focus:border-primary focus:ring-1 focus:ring-primary min-h-[44px]"
+        >
+        <span id="input-field-text-1-hint" class="font-body text-label-md text-on-surface-variant" data-design-text-token="label-md">Gunakan judul yang ringkas dan deskriptif.</span>
+      </label>
+
+      <!-- COMPONENT: input-field-error -->
+      <label data-component-id="input-field-error" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Email Institusi</span>
+        <input
+          type="email"
+          value="admin@gmail.com"
+          aria-invalid="true"
+          aria-describedby="input-text-1-error"
+          class="w-full rounded bg-surface-container-lowest border border-error px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-error focus:ring-1 focus:ring-error min-h-[44px]"
+        >
+        <span id="input-text-1-error" role="alert" class="font-body text-label-md text-error" data-design-text-token="label-md">Gunakan alamat email resmi @iic.ac.id.</span>
+      </label>
+    </div>
+
+<!-- Variant: With Icon & Search -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg max-w-2xl">
+      <!-- COMPONENT: input-field-icon -->
+      <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Cari Proyek atau Tag</span>
+        <div class="relative flex items-center">
+          <span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-gutter-md pointer-events-none" aria-hidden="true">search</span>
+          <input
+            type="search"
+            placeholder="Ketik judul proyek, NIM, atau tag..."
+            class="w-full rounded bg-surface-container-lowest border border-outline-variant pl-10 pr-gutter-md py-gutter-sm text-body-md text-on-surface placeholder:text-on-surface-variant/70 focus:border-primary focus:ring-1 focus:ring-primary min-h-[44px]"
+          >
+        </div>
+      </label>
+    </div>

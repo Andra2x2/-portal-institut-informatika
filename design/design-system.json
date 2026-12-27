@@ -1,0 +1,425 @@
+{
+  "name": "assets/canvas_node_node_1047611506650345202",
+  "displayName": "Institut Informatika Cendekia - Design System",
+  "version": 1,
+  "identity": {
+    "voice": "- **Nada suara**: Akademik, informatif, lugas, dan membanggakan karya mahasiswa tanpa jargon pemasaran berlebihan.\n- **Kapitalisasi**: Gunakan *sentence case* untuk judul berita, deskripsi, dan label formulir; *title case* hanya untuk nama resmi program studi, jabatan, dan nama institusi.\n- **Label aksi**: Gunakan frasa kata kerja yang jelas (contoh: *Jelajahi Program Studi*, *Lihat Detail Proyek*, *Simpan Perubahan*, *Tambah Tag Baru*).\n- **Angka & tanggal**: Format tanggal Indonesia (`24 Desember 2026`), angka metrik menggunakan `tabular-nums`.",
+    "statement": "Sistem desain editorial-akademik untuk portal Institut Informatika Cendekia (IIC) dan dashboard admin yang bersih, terstruktur, dan berwibawa.",
+    "description": "**Cendekia Academic System** dirancang untuk **Institut Informatika Cendekia (IIC)**, sebuah institusi pendidikan tinggi bidang informatika, rekayasa perangkat lunak, IoT, dan teknologi finansial. Sistem desain ini memadukan ketegasan institusi akademik dengan kejernihan produk digital modern.\n\nGaya visualnya mengusung **Editorial Minimalist Academic**: ruang putih yang lega, hierarki tipografi serif-sans yang kontras untuk membedakan narasi kelembagaan dengan data operasional, serta permukaan tonal lembut tanpa bayangan berat atau gradien dekoratif.",
+    "name": "Cendekia Academic System"
+  },
+  "tokens": {
+    "type": [
+      {
+        "letterSpacing": "0px",
+        "id": "body-lg",
+        "size": "16px",
+        "lineHeight": "26px",
+        "weight": 400,
+        "family": "Instrument Sans",
+        "name": "Body LG"
+      },
+      {
+        "family": "Instrument Sans",
+        "weight": 400,
+        "size": "14px",
+        "lineHeight": "22px",
+        "id": "body-md",
+        "name": "Body MD",
+        "letterSpacing": "0px"
+      },
+      {
+        "lineHeight": "62px",
+        "letterSpacing": "-0.5px",
+        "name": "Display LG",
+        "size": "56px",
+        "family": "Instrument Serif",
+        "weight": 400,
+        "id": "display-lg"
+      },
+      {
+        "weight": 400,
+        "name": "Headline LG",
+        "letterSpacing": "-0.25px",
+        "id": "headline-lg",
+        "family": "Instrument Serif",
+        "lineHeight": "46px",
+        "size": "40px"
+      },
+      {
+        "id": "headline-md",
+        "size": "28px",
+        "letterSpacing": "-0.25px",
+        "weight": 600,
+        "name": "Headline MD",
+        "family": "Instrument Sans",
+        "lineHeight": "36px"
+      },
+      {
+        "lineHeight": "28px",
+        "letterSpacing": "0px",
+        "weight": 600,
+        "id": "headline-sm",
+        "name": "Headline SM",
+        "size": "22px",
+        "family": "Instrument Sans"
+      },
+      {
+        "name": "Label LG",
+        "family": "Instrument Sans",
+        "size": "14px",
+        "weight": 600,
+        "id": "label-lg",
+        "letterSpacing": "0px",
+        "lineHeight": "20px"
+      },
+      {
+        "id": "label-md",
+        "lineHeight": "16px",
+        "size": "12px",
+        "weight": 500,
+        "name": "Label MD",
+        "letterSpacing": "0.25px",
+        "family": "Instrument Sans"
+      },
+      {
+        "name": "Label SM",
+        "lineHeight": "14px",
+        "id": "label-sm",
+        "letterSpacing": "0.25px",
+        "weight": 500,
+        "size": "12px",
+        "family": "Instrument Sans"
+      },
+      {
+        "id": "mono-md",
+        "letterSpacing": "0px",
+        "weight": 500,
+        "size": "13px",
+        "lineHeight": "20px",
+        "family": "Source Code Pro",
+        "name": "Mono MD"
+      },
+      {
+        "letterSpacing": "0px",
+        "weight": 600,
+        "id": "title-lg",
+        "size": "18px",
+        "lineHeight": "26px",
+        "family": "Instrument Sans",
+        "name": "Title LG"
+      },
+      {
+        "letterSpacing": "0px",
+        "lineHeight": "24px",
+        "weight": 600,
+        "name": "Title MD",
+        "size": "16px",
+        "id": "title-md",
+        "family": "Instrument Sans"
+      }
+    ],
+    "radius": [
+      {
+        "value": "10px",
+        "name": "DEFAULT",
+        "id": "DEFAULT"
+      },
+      {
+        "name": "full",
+        "id": "full",
+        "value": "9999px"
+      },
+      {
+        "value": "16px",
+        "name": "lg",
+        "id": "lg"
+      },
+      {
+        "value": "12px",
+        "name": "md",
+        "id": "md"
+      },
+      {
+        "name": "sm",
+        "id": "sm",
+        "value": "6px"
+      },
+      {
+        "value": "24px",
+        "id": "xl",
+        "name": "xl"
+      }
+    ],
+    "colors": [
+      {
+        "name": "Accent",
+        "role": "accent",
+        "value": "#D97707",
+        "foreground": "#2A2A2A",
+        "id": "accent"
+      },
+      {
+        "id": "background",
+        "role": "background",
+        "foreground": "#1A1B21",
+        "value": "#F9F9FF",
+        "name": "Background"
+      },
+      {
+        "id": "error",
+        "role": "error",
+        "value": "#BA1A1A",
+        "foreground": "#FFFFFF",
+        "name": "Error"
+      },
+      {
+        "foreground": "#93000A",
+        "value": "#FFDAD6",
+        "role": "error-container",
+        "id": "error-container",
+        "name": "Error Container"
+      },
+      {
+        "id": "inverse-surface",
+        "role": "inverse-surface",
+        "foreground": "#F0F0F7",
+        "value": "#2F3036",
+        "name": "Inverse Surface"
+      },
+      {
+        "value": "#737782",
+        "id": "outline",
+        "role": "outline",
+        "name": "Outline"
+      },
+      {
+        "value": "#C3C6D3",
+        "role": "outline-variant",
+        "name": "Outline Variant",
+        "id": "outline-variant"
+      },
+      {
+        "name": "Primary",
+        "value": "#00367A",
+        "foreground": "#FFFFFF",
+        "role": "primary",
+        "id": "primary"
+      },
+      {
+        "name": "Primary Container",
+        "id": "primary-container",
+        "foreground": "#FFFFFF",
+        "value": "#1B4D9B",
+        "role": "primary-container"
+      },
+      {
+        "id": "primary-soft",
+        "foreground": "#001A42",
+        "role": "primary-soft",
+        "value": "#D8E2FF",
+        "name": "Primary Soft"
+      },
+      {
+        "foreground": "#FFFFFF",
+        "role": "secondary",
+        "name": "Secondary",
+        "value": "#505E7E",
+        "id": "secondary"
+      },
+      {
+        "foreground": "#21304E",
+        "role": "secondary-container",
+        "id": "secondary-container",
+        "value": "#CBDAFF",
+        "name": "Secondary Container"
+      },
+      {
+        "role": "success",
+        "id": "success",
+        "foreground": "#FFFFFF",
+        "value": "#15803D",
+        "name": "Success"
+      },
+      {
+        "role": "success-container",
+        "value": "#DCFCE7",
+        "id": "success-container",
+        "foreground": "#14532D",
+        "name": "Success Container"
+      },
+      {
+        "name": "Surface",
+        "id": "surface",
+        "foreground": "#1A1B21",
+        "value": "#F9F9FF",
+        "role": "surface"
+      },
+      {
+        "name": "Surface Container",
+        "value": "#EDEDF5",
+        "role": "surface-container",
+        "id": "surface-container"
+      },
+      {
+        "role": "surface-container-high",
+        "id": "surface-container-high",
+        "value": "#E8E7EF",
+        "name": "Surface Container High"
+      },
+      {
+        "role": "surface-container-highest",
+        "value": "#E2E2E9",
+        "name": "Surface Container Highest",
+        "id": "surface-container-highest"
+      },
+      {
+        "role": "surface-container-low",
+        "name": "Surface Container Low",
+        "value": "#F3F3FA",
+        "id": "surface-container-low"
+      },
+      {
+        "role": "surface-container-lowest",
+        "value": "#FFFFFF",
+        "name": "Surface Container Lowest",
+        "id": "surface-container-lowest"
+      },
+      {
+        "foreground": "#434751",
+        "name": "Surface Variant",
+        "role": "surface-variant",
+        "value": "#DFE2EF",
+        "id": "surface-variant"
+      },
+      {
+        "foreground": "#FFFFFF",
+        "id": "tertiary",
+        "value": "#904D00",
+        "name": "Tertiary",
+        "role": "tertiary"
+      },
+      {
+        "value": "#FFEDE3",
+        "role": "tertiary-container",
+        "name": "Tertiary Container",
+        "foreground": "#4D2600",
+        "id": "tertiary-container"
+      },
+      {
+        "id": "warning",
+        "value": "#B45309",
+        "foreground": "#FFFFFF",
+        "role": "warning",
+        "name": "Warning"
+      },
+      {
+        "id": "warning-container",
+        "value": "#FEF3C7",
+        "foreground": "#78350F",
+        "role": "warning-container",
+        "name": "Warning Container"
+      }
+    ],
+    "surface": {
+      "dark": {
+        "foreground": "#1A1B21",
+        "surface": "#EDEDF5",
+        "outline": "#C3C6D3",
+        "onSurface": "#434751",
+        "background": "#F9F9FF"
+      },
+      "light": {
+        "outline": "#C3C6D3",
+        "background": "#F9F9FF",
+        "surface": "#EDEDF5",
+        "foreground": "#1A1B21",
+        "onSurface": "#434751"
+      }
+    },
+    "spacing": [
+      {
+        "name": "gutter-lg",
+        "value": "24px",
+        "id": "gutter-lg"
+      },
+      {
+        "value": "16px",
+        "id": "gutter-md",
+        "name": "gutter-md"
+      },
+      {
+        "value": "8px",
+        "name": "gutter-sm",
+        "id": "gutter-sm"
+      },
+      {
+        "value": "32px",
+        "name": "gutter-xl",
+        "id": "gutter-xl"
+      },
+      {
+        "value": "4px",
+        "name": "gutter-xs",
+        "id": "gutter-xs"
+      },
+      {
+        "value": "16px",
+        "id": "page-margin",
+        "name": "page-margin"
+      },
+      {
+        "id": "section-lg",
+        "name": "section-lg",
+        "value": "72px"
+      },
+      {
+        "value": "48px",
+        "name": "section-sm",
+        "id": "section-sm"
+      }
+    ]
+  },
+  "components": [
+    {
+      "id": "button",
+      "name": "Button",
+      "category": "Actions",
+      "file": "components/button.html",
+      "variants": 3,
+      "bytes": 6113
+    },
+    {
+      "id": "card",
+      "name": "Card",
+      "category": "Containment",
+      "file": "components/card.html",
+      "variants": 3,
+      "bytes": 4172
+    },
+    {
+      "id": "chip",
+      "name": "Chip",
+      "category": "Feedback",
+      "file": "components/chip.html",
+      "variants": 3,
+      "bytes": 3591
+    },
+    {
+      "id": "input-field",
+      "name": "Input Field",
+      "category": "Forms",
+      "file": "components/input-field.html",
+      "variants": 2,
+      "bytes": 3017
+    },
+    {
+      "id": "table",
+      "name": "Table",
+      "category": "Navigation",
+      "file": "components/table.html",
+      "variants": 1,
+      "bytes": 2600
+    }
+  ]
+}

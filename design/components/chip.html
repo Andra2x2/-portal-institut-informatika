@@ -1,0 +1,70 @@
+<!-- Component Group: Chip (Feedback) -->
+
+<!-- Variant: Filter & Action -->
+<div class="flex flex-wrap items-center gap-gutter-sm">
+      <!-- COMPONENT: chip-filter-selected -->
+      <button
+        data-component-id="chip-filter-selected"
+        data-component-type="chip"
+        data-component-variant="filter"
+        aria-pressed="true"
+        type="button"
+        class="inline-flex items-center gap-gutter-xs bg-primary text-on-primary px-gutter-md py-gutter-sm rounded-full min-h-[36px] transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+      >
+        <span class="font-label text-label-md" data-design-text-token="label-md">Semua Proyek</span>
+      </button>
+
+      <!-- COMPONENT: chip-filter -->
+      <button
+        data-component-id="chip-filter"
+        data-component-type="chip"
+        data-component-variant="filter"
+        aria-pressed="false"
+        type="button"
+        class="inline-flex items-center gap-gutter-xs bg-surface-container-lowest text-on-surface-variant border border-outline-variant px-gutter-md py-gutter-sm rounded-full min-h-[36px] hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+      >
+        <span class="font-label text-label-md" data-design-text-token="label-md">Kecerdasan Buatan</span>
+      </button>
+
+      <!-- COMPONENT: chip-action -->
+      <button
+        data-component-id="chip-action"
+        data-component-type="chip"
+        data-component-variant="action"
+        type="button"
+        class="inline-flex items-center gap-gutter-xs bg-primary-soft text-on-primary-soft px-gutter-md py-gutter-xs rounded-full min-h-[32px] hover:bg-secondary-container transition-colors duration-state-change ease-state-change"
+      >
+        <span class="font-label text-label-md" data-design-text-token="label-md">Internet of Things</span>
+      </button>
+    </div>
+
+<!-- Variant: Input -->
+<div class="flex flex-wrap items-center gap-gutter-sm">
+      <!-- COMPONENT: chip-input -->
+      <span
+        data-component-id="chip-input"
+        data-component-type="chip"
+        data-component-variant="input"
+        class="inline-flex items-center gap-gutter-xs bg-surface-container text-on-surface px-gutter-md py-gutter-xs rounded-full min-h-[32px]"
+      >
+        <span class="font-label text-label-md" data-design-text-token="label-md">FinTech</span>
+        <button type="button" aria-label="Hapus tag FinTech" class="inline-flex items-center justify-center text-on-surface-variant hover:text-on-surface rounded-full">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">close</span>
+        </button>
+      </span>
+    </div>
+
+<!-- Variant: With Icon -->
+<div class="flex flex-wrap items-center gap-gutter-sm">
+      <!-- COMPONENT: chip-with-icon -->
+      <button
+        data-component-id="chip-with-icon"
+        data-component-type="chip"
+        data-component-variant="with-icon"
+        type="button"
+        class="inline-flex items-center gap-gutter-xs bg-tertiary-container text-on-tertiary-container px-gutter-md py-gutter-xs rounded-full min-h-[32px] hover:opacity-90 transition-opacity duration-state-change ease-state-change"
+      >
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">local_offer</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Tambah Tag</span>
+      </button>
+    </div>

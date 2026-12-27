@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Ilustrasi rak buku perpustakaan">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EFF4FB"/>
+      <stop offset="1" stop-color="#DCE8F5"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect x="150" y="70" width="500" height="310" rx="14" fill="#FFFFFF"/>
+  <rect x="150" y="70" width="500" height="310" rx="14" fill="none" stroke="#073B78" stroke-opacity="0.25" stroke-width="3"/>
+  <!-- baris rak 1 -->
+  <rect x="185" y="105" width="34" height="105" rx="5" fill="#073B78"/>
+  <rect x="227" y="92" width="30" height="118" rx="5" fill="#164C86"/>
+  <rect x="265" y="118" width="26" height="92" rx="5" fill="#C58B68"/>
+  <rect x="299" y="100" width="32" height="110" rx="5" fill="#073B78"/>
+  <rect x="339" y="122" width="24" height="88" rx="5" fill="#164C86"/>
+  <rect x="370" y="95" width="218" height="18" rx="9" fill="#DCE8F5"/>
+  <rect x="175" y="210" width="450" height="12" rx="6" fill="#073B78"/>
+  <!-- baris rak 2 -->
+  <rect x="185" y="245" width="28" height="90" rx="5" fill="#164C86"/>
+  <rect x="221" y="232" width="34" height="103" rx="5" fill="#C58B68"/>
+  <rect x="263" y="252" width="26" height="83" rx="5" fill="#073B78"/>
+  <rect x="297" y="240" width="30" height="95" rx="5" fill="#164C86"/>
+  <rect x="335" y="258" width="24" height="77" rx="5" fill="#C58B68"/>
+  <rect x="430" y="232" width="180" height="103" rx="10" fill="#DCE8F5"/>
+  <rect x="452" y="254" width="136" height="14" rx="7" fill="#073B78" opacity="0.75"/>
+  <rect x="452" y="280" width="100" height="14" rx="7" fill="#164C86" opacity="0.65"/>
+  <rect x="452" y="306" width="118" height="14" rx="7" fill="#C58B68"/>
+  <rect x="175" y="335" width="450" height="12" rx="6" fill="#073B78"/>
+  <!-- ikon lensa pembesar -->
+  <circle cx="585" cy="150" r="34" fill="none" stroke="#073B78" stroke-width="9"/>
+  <line x1="612" y1="177" x2="642" y2="207" stroke="#073B78" stroke-width="11" stroke-linecap="round"/>
+</svg>

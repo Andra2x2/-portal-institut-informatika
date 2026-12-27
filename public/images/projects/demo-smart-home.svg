@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Ilustrasi rumah pintar dengan sinyal nirkabel">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EFF4FB"/>
+      <stop offset="1" stop-color="#DCE8F5"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="665" cy="80" r="38" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="130" cy="95" r="26" fill="#FFFFFF" opacity="0.6"/>
+  <!-- rumah -->
+  <path d="M400 118 L548 238 H522 V382 H278 V238 H252 Z" fill="#FFFFFF" stroke="#073B78" stroke-opacity="0.3" stroke-width="3"/>
+  <path d="M232 248 L400 108 L568 248 L540 248 L400 140 L260 248 Z" fill="#073B78"/>
+  <rect x="376" y="298" width="48" height="84" rx="6" fill="#073B78"/>
+  <circle cx="415" cy="342" r="5" fill="#FFFFFF"/>
+  <rect x="308" y="272" width="44" height="40" rx="5" fill="#DCE8F5"/>
+  <rect x="448" y="272" width="44" height="40" rx="5" fill="#DCE8F5"/>
+  <!-- sinyal wifi di atas atap -->
+  <g fill="none" stroke="#164C86" stroke-width="8" stroke-linecap="round">
+    <path d="M364 128 a52 52 0 0 1 72 0"/>
+    <path d="M378 112 a34 34 0 0 1 44 0"/>
+  </g>
+  <circle cx="400" cy="140" r="7" fill="#164C86"/>
+  <!-- bohlam pintar -->
+  <g>
+    <circle cx="180" cy="300" r="30" fill="#FFFFFF" stroke="#073B78" stroke-opacity="0.3" stroke-width="3"/>
+    <path d="M168 326 h24 l-5 18 h-14 Z" fill="#164C86"/>
+    <path d="M180 282 v-14 M158 290 l-10 -10 M202 290 l10 -10" stroke="#C58B68" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <!-- sensor suhu -->
+  <g>
+    <rect x="600" y="250" width="72" height="96" rx="12" fill="#FFFFFF" stroke="#073B78" stroke-opacity="0.3" stroke-width="3"/>
+    <circle cx="636" cy="288" r="16" fill="none" stroke="#164C86" stroke-width="6"/>
+    <path d="M636 288 v-8" stroke="#164C86" stroke-width="6" stroke-linecap="round"/>
+    <rect x="618" y="318" width="36" height="8" rx="4" fill="#164C86"/>
+  </g>
+  <rect y="382" width="800" height="68" fill="#DCE8F5"/>
+</svg>

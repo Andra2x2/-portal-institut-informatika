@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Ilustrasi placeholder proyek mahasiswa">
+  <rect width="800" height="450" fill="#F3F3FA"/>
+  <circle cx="170" cy="370" r="180" fill="#D8E2FF" opacity="0.65"/>
+  <rect x="330" y="80" width="380" height="230" rx="16" fill="#FFFFFF" stroke="#C3C6D3" stroke-width="2"/>
+  <rect x="355" y="110" width="150" height="12" rx="6" fill="#00367A" opacity="0.75"/>
+  <rect x="355" y="140" width="330" height="10" rx="5" fill="#EDEDF5"/>
+  <rect x="355" y="165" width="270" height="10" rx="5" fill="#EDEDF5"/>
+  <rect x="355" y="200" width="95" height="75" rx="10" fill="#F3F3FA" stroke="#C3C6D3" stroke-width="2"/>
+  <rect x="465" y="200" width="95" height="75" rx="10" fill="#F3F3FA" stroke="#C3C6D3" stroke-width="2"/>
+  <rect x="575" y="200" width="110" height="75" rx="10" fill="#F3F3FA" stroke="#C3C6D3" stroke-width="2"/>
+  <text x="70" y="345" font-family="system-ui, sans-serif" font-size="22" font-weight="600" fill="#00367A">Konten contoh</text>
+  <text x="70" y="377" font-family="system-ui, sans-serif" font-size="15" fill="#434751">Gambar proyek resmi belum tersedia</text>
+</svg>

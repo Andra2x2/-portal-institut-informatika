@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Pola titik sangat halus untuk panel editorial (tanpa gambar). */
+.bg-dot-grid {
+    background-image: radial-gradient(circle, rgba(7, 59, 120, 0.13) 1px, transparent 1px);
+    background-size: 22px 22px;
+}
+
+.bg-dot-grid-light {
+    background-image: radial-gradient(circle, rgba(255, 255, 255, 0.16) 1px, transparent 1px);
+    background-size: 22px 22px;
+}
+
+/* Fokus keyboard yang terlihat konsisten untuk tautan dan tombol. */
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
+    outline: 2px solid #073b78;
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}

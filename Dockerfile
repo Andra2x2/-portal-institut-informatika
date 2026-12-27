@@ -56,17 +56,18 @@ COPY --from=frontend /app/public/build ./public/build
 
 # Autoloader produksi tanpa menjalankan optimize/script artisan.
 # Manifest package Laravel akan dibangun saat runtime pertama kali.
-RUN composer dump-autoload --optimize --no-dev --no-scripts
-
-COPY Caddyfile /etc/caddy/Caddyfile
-
 RUN mkdir -p \
         storage/logs \
         storage/framework/cache \
         storage/framework/sessions \
         storage/framework/views \
-        bootstrap/cache \
-    && chown -R www-data:www-data storage bootstrap/cache \
+        bootstrap/cache
+
+RUN composer dump-autoload --optimize --no-dev
+
+COPY Caddyfile /etc/caddy/Caddyfile
+
+RUN chown -R www-data:www-data storage bootstrap/cache \
     && chmod -R ug+rwX storage bootstrap/cache
 
 EXPOSE 80
